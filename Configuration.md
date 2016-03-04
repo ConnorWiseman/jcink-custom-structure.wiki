@@ -13,3 +13,15 @@ customIndex.initialize({
 });
 </script>
 ```
+
+### Execution Timers
+Each module also accepts an optional `time` property that, if set to true, will log the execution time of the module to the browser console.
+```html
+<% BOARD %>
+<script>
+customIndex.initialize({
+    time: true,
+    html: 'Your markup here!'
+});
+</script>
+```
