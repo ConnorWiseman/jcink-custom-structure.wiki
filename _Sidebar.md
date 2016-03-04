@@ -1,4 +1,6 @@
+__Setup__
 [Installation](https://github.com/ConnorWiseman/jcink-custom-structure/wiki/Installation)
+
 [Configuration](https://github.com/ConnorWiseman/jcink-custom-structure/wiki/Configuration)
 
 __Configuration References__
